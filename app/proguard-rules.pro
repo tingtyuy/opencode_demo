@@ -1,0 +1,1 @@
+-keep class android.graphics.pdf.PdfRenderer { *; }
